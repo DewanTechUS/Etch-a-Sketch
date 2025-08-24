@@ -15,9 +15,7 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   /* Subtle gradient background */
-  background: radial-gradient(
-    1200px 600px at 10% -10%,
-    #f7f7ff 30%, #e8f0ff 60%, #e9f7f7 90%
+  background: white
   );
   color: #111;
   display: grid;
